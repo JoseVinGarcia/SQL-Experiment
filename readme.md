@@ -1,4 +1,4 @@
-# SQL!
+# Mercado: estudo de SQL com MySQL
 
 Um estudo simples de SQL, feito e testado no **MySQL Workbench 8.0.40 Community**, com versão de servidor de **8.4.3**.
 
