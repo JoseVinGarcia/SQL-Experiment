@@ -6,7 +6,7 @@ USE Mercado;
 -- Sempre bom rodar um SELECT antes!
 -- Ordem ideal: primeiro tabelas filhas, depois a tabela mãe (chaves estrangeiras).
 
- -- Aqui começa a transição
+ -- Aqui começa a transação
 START TRANSACTION;
 DELETE FROM pedido_pagamento WHERE nro_pedido = 16;
 DELETE FROM pedido_item      WHERE nro_pedido = 16;

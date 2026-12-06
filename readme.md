@@ -27,7 +27,10 @@ Rode os seguintes arquivos .sql em ordem:
 1. 01_CREATE.sql
 2. 02_ALTER.sql
 3. 03_QUERY.sql
+Para o item 4, antes você deve executar os comandos comentados no arquivo:
 4. 04_DELETE_and_BACKUP.sql
+
+Incluí também na pasta *Assets* um arquivo PDF do diagrama e um export .sql do banco
 
 ### Afazeres
 
@@ -36,3 +39,9 @@ Rode os seguintes arquivos .sql em ordem:
 - [X] Comandos de Consulta
 - [X] Comandos de Backup
 - [X] Comandos de remoção
+
+### Próximos Passos
+- [ ] Views
+- [ ] Índices
+- [ ] Window Functions
+- [ ] Stored procedures

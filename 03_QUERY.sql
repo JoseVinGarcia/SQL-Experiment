@@ -3,7 +3,7 @@
 USE Mercado;
 
 -- Consulta 1: Nome de clientes com telefone, organizados por ordem alfabética:
-SELECT * FROM mercado.cliente
+SELECT * FROM cliente
 WHERE telefone IS NOT NULL
 ORDER BY nome;
 
@@ -13,8 +13,8 @@ ORDER BY custo DESC
 LIMIT 3;
 
 -- Consulta 3: Pedidos de Janeiro/2019
-SELECT * FROM mercado.pedido
-WHERE data_emissao BETWEEN '2019_01_01' AND '2019_01_31';
+SELECT * FROM pedido
+WHERE data_emissao BETWEEN '2019-01-01' AND '2019-01-31';
 
 -- Consulta 4: Quantidade de produtos por grupo, incluindo grupos vazios
 SELECT g.descricao, count(p.cod_grupo) AS quantidade
@@ -40,7 +40,7 @@ ORDER BY total DESC;
 SELECT p.codigo, p.descricao, COALESCE(SUM(pi.quantidade),0) AS quantidade_vendida
 FROM produto p
 LEFT JOIN pedido_item pi
-ON p.codigo = pi.codigo_produto
+ON p.codigo = pi.codigo_produto AND pi.cancelado = 'N'
 GROUP BY p.codigo, p.descricao
 ORDER BY quantidade_vendida DESC;
 

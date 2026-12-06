@@ -1,7 +1,7 @@
 -- Criando banco
 DROP DATABASE IF EXISTS Mercado;
 
--- O charset é para evitar duplicações ao rodar novamente o código
+-- O charset define a codificação (acentos)
 CREATE DATABASE Mercado CHARACTER SET utf8mb4;
 
 USE Mercado;

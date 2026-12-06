@@ -33,7 +33,7 @@ MODIFY Marca VARCHAR(200) DEFAULT 'n/a';
 ALTER TABLE produto
 DROP COLUMN Marca;
 
--- Adicionado o valor de custo onde está NULL
+-- Adicionado valores onde constam NULL
 UPDATE produto
 SET cod_grupo = 1
 WHERE codigo IN (6,7);
