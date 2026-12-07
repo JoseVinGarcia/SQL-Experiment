@@ -2,6 +2,8 @@
 
 Um estudo simples de SQL, feito e testado no **MySQL Workbench 8.0.40 Community**, com versão de servidor de **8.4.3**.
 
+![Capa](./Assets/Diagram.png)
+
 ### Por quê?
 
 Uma prova de que um banco pode ser criado com comandos simples e consultas eficientes. Vou mapear e documentar meus passos a medida que for atualizando o banco.
